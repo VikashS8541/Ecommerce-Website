@@ -1,0 +1,128 @@
+🧠 PROJECT FLOW (START → FINISH)
+
+Ye sabse important part hai — isi order me kaam karna 👇
+
+🚀 STEP 1: Project Setup
+Vite React app create karo
+Tailwind setup
+shadcn init
+Clean folder structure banao
+src/
+ ├── components/
+ ├── pages/
+ ├── context/
+ ├── services/
+ ├── routes/
+
+👉 Abhi UI ya logic mat likho — sirf setup
+
+🚀 STEP 2: Routing Setup
+react-router-dom setup
+Pages create karo:
+Home
+Shop
+ProductDetails
+Cart
+
+👉 Abhi blank pages bhi chalega
+
+🚀 STEP 3: Navbar (First UI)
+Logo
+Links (Home, Shop, Cart)
+Cart count (dummy for now)
+
+👉 Reason: Navigation ready hoga toh flow clear ho jayega
+
+🚀 STEP 4: API Setup
+services/api.js file banao
+axios se function likho:
+GET products
+GET single product
+
+👉 Example API:
+
+https://dummyjson.com/products
+🚀 STEP 5: TanStack Query Setup
+QueryClient + Provider wrap karo App me
+Shop page me data fetch karo
+
+👉 Output:
+
+Product list screen par dikhna chahiye
+🚀 STEP 6: Product Card Component
+Image
+Title
+Price
+Button
+
+👉 Yahin pe basic animation add karo:
+
+hover scale
+button tap
+
+(using Framer Motion)
+
+🚀 STEP 7: Product Listing Page (Shop)
+Grid layout
+Map products → ProductCard
+
+👉 Ab tumhara real UI start ho gaya
+
+🚀 STEP 8: Product Details Page
+Click → route /product/:id
+Single product fetch karo
+Show:
+Image
+Title
+Description
+Add to Cart
+🚀 STEP 9: Cart System (MAIN LOGIC 🔥)
+
+👉 context banao:
+
+context/CartContext.jsx
+
+Features:
+
+Add to cart
+Remove item
+Increase/decrease quantity
+Total price
+
+👉 Is step se tum intermediate level me enter karte ho
+
+🚀 STEP 10: Cart Page
+Items list
+Quantity controls
+Total price
+Remove button
+🚀 STEP 11: Toast + UX Improve
+Add to cart → toast (sonner)
+Loading state
+Error handling
+🚀 STEP 12: Checkout Form (Optional but good)
+
+Use:
+👉 React Hook Form
+
+Fields:
+
+Name
+Address
+Phone
+🚀 STEP 13: Final Polish
+Responsive design
+Clean spacing
+Reusable components
+Remove console logs
+Code clean karo
+🎯 FINAL RESULT (Tum kya bana loge)
+
+✔ Real product listing
+✔ Dynamic routing
+✔ Cart system (working)
+✔ API integration
+✔ Basic animation
+✔ Clean UI (shadcn)
+
+👉 Ye portfolio-ready project hai
